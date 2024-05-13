@@ -42,3 +42,53 @@
 | updated-at  | datetime  | not null              |
 
 * user_id always sends money to the receiver_id
+
+## `Comments`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| expense_id  | integer   | not null, foreign key |
+| comment     | string    | not null              |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+
+## BONUS
+
+## `Groups`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| creator_id  | integer   | not null, foreign key |
+| group_name  | string    | not null              |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+
+## `Memberships`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| group_id    | integer   | not null, foreign key |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+
+## `Group Expenses`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| group_id    | integer   | not null, foreign key |
+| description | string    | not null              |
+| amount      | integer   | not null              |
+| expense_date| datetime  | not null              |
+| settled     | boolean   | default value = False |
+| notes       | string    |                       |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+## ``
