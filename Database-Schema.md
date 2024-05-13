@@ -1,3 +1,3 @@
 # Database schema here
 
-## `Users`
+## Users
