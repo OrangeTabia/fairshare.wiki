@@ -12,7 +12,6 @@
 
 
 ## `Friends Expenses`
-
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -29,7 +28,6 @@
 * payer_id owes the money 
 
 ## `Payments`
-
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -43,7 +41,6 @@
 * user_id always sends money to the receiver_id
 
 ## `Comments`
-
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -57,7 +54,6 @@
 ## BONUS
 
 ## `Groups`
-
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
