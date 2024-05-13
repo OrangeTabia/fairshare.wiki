@@ -8,7 +8,7 @@ FauxSplitwise, a Splitwise clone, is a website for users to split shared expense
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like paying or sending charges and posting receipts or comments).
 * Logged in users are directed to their profile page which displays their expenses.
-* Logged out can only access the landing page.
+* Logged out users can ONLY access the landing page.
 
 ## 2. Expenses
 
