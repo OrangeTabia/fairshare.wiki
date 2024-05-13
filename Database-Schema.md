@@ -1,7 +1,6 @@
 # Database schema here
 
 ## `Users`
-
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
