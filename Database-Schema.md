@@ -1,5 +1,7 @@
 # Database Schema
 
+![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/f2eaa60f-c755-4708-bf18-d83488ddb5c0)
+
 ## `Users`
 
 | column name | data type | details               |
