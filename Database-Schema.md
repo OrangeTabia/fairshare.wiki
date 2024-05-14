@@ -20,7 +20,7 @@
 | payer_id    | integer   | not null, foreign key |
 | receiver_id | integer   | not null, foreign key |
 | description | string    | not null              |
-| amount      | integer   | not null              |
+| amount_owed | integer   | not null              |
 | expense_date| datetime  | not null              |
 | settled     | boolean   | default value = False |
 | notes       | string    |                       |
@@ -36,7 +36,7 @@
 | id          | integer   | not null, primary key |
 | expense_id  | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
-| amount      | integer   | not null              |
+| amount_payed| integer   | not null              |
 | payment_date| datetime  | not null              |
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
