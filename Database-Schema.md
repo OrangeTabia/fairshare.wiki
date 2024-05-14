@@ -49,7 +49,7 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | expense_id  | integer   | not null, foreign key |
-| comment     | string    | not null              |
+| comment     | string    |                       |
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
