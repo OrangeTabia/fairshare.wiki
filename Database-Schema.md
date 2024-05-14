@@ -128,3 +128,5 @@
 | payment_date| datetime  | not null              |
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
+
+* separate from payments due to potentially conflicting expense_ids
