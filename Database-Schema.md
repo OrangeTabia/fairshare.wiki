@@ -14,6 +14,18 @@
 | updated_at  | datetime  | not null              |
 
 
+## `Friends`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| friend_id   | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* many-to-many join table between Users
+
+
 ## `Friends Expenses`
 
 | column name | data type | details                  |
@@ -56,16 +68,6 @@
 | updated_at  | datetime  | not null              |
 
 
-## `Friends`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| friend_id   | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-
 ## BONUS
 
 ## `Groups`
@@ -90,18 +92,6 @@
 | updated_at  | datetime  | not null              |
 
 
-## `Group Expense Memberships`
-| column name | data type | details                 |
-|-------------|-----------|-------------------------|
-| id          | integer   | not null, primary key   |
-| user_id     | integer   | not null, foreign key   |
-| expense_id  | integer   | not null, foreign key   |
-| is_receiving| boolean   | not null, default = True|
-| amount      | integer   | not null                |
-| created_at  | datetime  | not null                |
-| updated_at  | datetime  | not null                |
-
-
 ## `Group Expenses`
 
 | column name | data type | details                   |
@@ -115,6 +105,18 @@
 | notes       | string    |                           |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+
+## `Group Expense Memberships`
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| user_id     | integer   | not null, foreign key   |
+| expense_id  | integer   | not null, foreign key   |
+| is_receiving| boolean   | not null, default = True|
+| amount      | integer   | not null                |
+| created_at  | datetime  | not null                |
+| updated_at  | datetime  | not null                |
 
 
 ## `Group Expense Payments`
