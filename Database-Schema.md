@@ -77,13 +77,25 @@
 | updated-at  | datetime  | not null              |
 
 
-## `Memberships`
+## `Group Memberships`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | group_id    | integer   | not null, foreign key |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+
+## `Group Expense Memberships`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| expense_id  | integer   | not null, foreign key |
+| is_receiving| boolean   | not null              |
+| amount      | integer   | not null              |
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
@@ -102,4 +114,15 @@
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-## ``
+
+## `Group Payments`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| expense_id  | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| amount_payed| integer   | not null              |
+| payment_date| datetime  | not null              |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
