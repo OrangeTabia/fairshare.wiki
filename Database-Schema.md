@@ -29,7 +29,7 @@
 
 * payer_id owes the money 
 
-## `Payments`
+## `Expense Payments`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -115,7 +115,7 @@
 | updated-at  | datetime  | not null              |
 
 
-## `Group Payments`
+## `Group Expense Payments`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
