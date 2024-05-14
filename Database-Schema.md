@@ -10,24 +10,24 @@
 | name        | string    | not null              |
 | email       | string    | not null, unique      |
 | password    | string    | not null              |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 ## `Friends Expenses`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| payer_id    | integer   | not null, foreign key |
-| receiver_id | integer   | not null, foreign key |
-| description | string    | not null              |
-| amount_owed | integer   | not null              |
-| expense_date| datetime  | not null              |
-| settled     | boolean   | default value = False |
-| notes       | string    |                       |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| column name | data type | details                  |
+|-------------|-----------|--------------------------|
+| id          | integer   | not null, primary key    |
+| payer_id    | integer   | not null, foreign key    |
+| receiver_id | integer   | not null, foreign key    |
+| description | string    | not null                 |
+| amount      | integer   | not null                 |
+| expense_date| datetime  | not null                 |
+| settled     | boolean   | not null, default = False|
+| notes       | string    |                          |
+| created_at  | datetime  | not null                 |
+| updated_at  | datetime  | not null                 |
 
 * payer_id owes the money 
 
@@ -36,12 +36,12 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| expense_id  | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
-| amount_payed| integer   | not null              |
+| expense_id  | integer   | not null, foreign key |
+| amount      | integer   | not null              |
 | payment_date| datetime  | not null              |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 ## `Comments`
@@ -52,8 +52,8 @@
 | user_id     | integer   | not null, foreign key |
 | expense_id  | integer   | not null, foreign key |
 | comment     | string    |                       |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 ## `Friends`
@@ -62,8 +62,8 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | friend_id   | integer   | not null, foreign key |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 ## BONUS
@@ -74,9 +74,9 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | creator_id  | integer   | not null, foreign key |
-| group_name  | string    | not null              |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| name        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 ## `Group Memberships`
@@ -86,35 +86,35 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | group_id    | integer   | not null, foreign key |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
 ## `Group Expense Memberships`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| expense_id  | integer   | not null, foreign key |
-| is_receiving| boolean   | not null              |
-| amount      | integer   | not null              |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| column name | data type | details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| user_id     | integer   | not null, foreign key   |
+| expense_id  | integer   | not null, foreign key   |
+| is_receiving| boolean   | not null, default = True|
+| amount      | integer   | not null                |
+| created_at  | datetime  | not null                |
+| updated_at  | datetime  | not null                |
 
 
 ## `Group Expenses`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| group_id    | integer   | not null, foreign key |
-| description | string    | not null              |
-| amount      | integer   | not null              |
-| expense_date| datetime  | not null              |
-| settled     | boolean   | default value = False |
-| notes       | string    |                       |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| group_id    | integer   | not null, foreign key     |
+| description | string    | not null                  |
+| amount      | integer   | not null                  |
+| settled     | boolean   | not null, default = False |
+| expense_date| datetime  | not null                  |
+| notes       | string    |                           |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 
 ## `Group Expense Payments`
@@ -122,11 +122,11 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| expense_id  | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
-| amount_payed| integer   | not null              |
+| expense_id  | integer   | not null, foreign key |
+| amount      | integer   | not null              |
 | payment_date| datetime  | not null              |
-| created-at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
-* separate from payments due to potentially conflicting expense_ids
+* separate from Expense Payments due to potentially conflicting expense_ids
