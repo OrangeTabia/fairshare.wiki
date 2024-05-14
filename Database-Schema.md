@@ -1,6 +1,7 @@
 # Database schema here
 
 ## `Users`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -12,6 +13,7 @@
 
 
 ## `Friends Expenses`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -28,6 +30,7 @@
 * payer_id owes the money 
 
 ## `Payments`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -38,9 +41,9 @@
 | created-at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-* user_id always sends money to the receiver_id
 
 ## `Comments`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -54,6 +57,7 @@
 ## BONUS
 
 ## `Groups`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -64,6 +68,7 @@
 
 
 ## `Memberships`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -74,6 +79,7 @@
 
 
 ## `Group Expenses`
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
