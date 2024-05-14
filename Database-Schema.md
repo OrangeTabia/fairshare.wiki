@@ -54,6 +54,16 @@
 | updated-at  | datetime  | not null              |
 
 
+## `Friends`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| friend_id   | integer   | not null, foreign key |
+| created-at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+
 ## BONUS
 
 ## `Groups`
