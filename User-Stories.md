@@ -38,6 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+
 ## FauxTweets
 
 ### Create FauxTweets
