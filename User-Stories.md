@@ -113,10 +113,10 @@
 
 ## Payments
 
-### Create Expense
+### Create a payment
 
-* As a logged in user, I want to be able to create a new expense.
-  * When I'm on the `/:userId` (with modal) page:
+* As a logged in user, I want to be able settle my expenses.
+  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
     * I can add a new expense between a friend or a group.
       * So that I can split expenses between my friend or group.
 
