@@ -99,7 +99,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | group_id    | integer   | not null, foreign key     |
-| description | string    | not null                  |
+| description | string    | string(200), not null     |
 | amount      | integer   | not null                  |
 | settled     | boolean   | not null, default = False |
 | expense_date| datetime  | not null                  |
