@@ -117,7 +117,7 @@
 
 * As a logged in user, I want to be able settle my expenses.
   * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
-    * I can settle expenses between a friend or a group now or set for a future date.
+    * I can pay expenses between a friend or a group, now or set for a future date.
       * So that I can pay off the friends I owe money to.
 
 ### Viewing Payments
