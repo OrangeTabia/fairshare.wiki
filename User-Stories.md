@@ -127,27 +127,33 @@
     * I can view the ten most recently settled payments.
       * So that I can view all my past payments and payments sent to me.
 
-* As a logged in user, I want to be able to view all of my pending expenses.
-  * When I'm on the `/:userId/dashboard` or `/:userId/friends/:friendId` page:
-    * I can view the ten most recent unsettled expenses whether I owe someone or they owe me.
-      * So that I can view all my current unsettled expenses.
 
-* As a logged in user, I want to be able to view a specific expense and its associated friends, group, comments, notes, and amounts due.
+## Friends
+
+### Add a Friend
+
+* As a logged in user, I want to be able to add friends to my account.
+  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
+    * I can click the Invite Friends button, or add button on the Friends headliner.
+      * I can add a friend to my friends list by entering their email.
+       * So that All my friends and I can split expenses fairly.
+
+### View Friends
+
+* As a logged in user, I want to be able to view all of my friends names in a list.
   * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view the details of the expense, as well as the associated friends, group, comments, notes, and amounts due.
-      * So that I can see what I owe, what is owed to me, and have the ability to add comments to and edit the specified expenses (when expense is expanded).
+    * I can view all my friends names with a scroll bar.
+      * So that I can see a list of all my friends.
 
-### Updating Expense
+* As a logged in user, I want to be able to view the details of expenses between each of my friends individually.
+  * When I'm on the `/:userId/friends/:friendId` page:
+    * I can view all expenses between me and my selected friend.
+      * So I can see if either of us owe each other any money.
 
-* As a logged in user, I want to be able to edit my expenses by clicking an Edit button associated with the expense anywhere that expense appears.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (click for modal) pages:
-    * I can click "Edit expense" to make permanent changes to any expense I am associated with.
-      * So that I can fix any errors in expenses I am associated with.
+### Delete Friends
 
-### Deleting Expense
-
-* As a logged in user, I want to be able to delete any expense I'm associated with by clicking a X button associated with the expense anywhere that expense appears.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-   * I can click an X button associated with the expense to permanently delete that expense.
-     * I will receive a confirmation modal asking if I am sure I want to delete the expense.
-       * So if the expense was a mistake I don't have to pay it.
+* As a logged in user, I want to be able to delete any any friend by clicking a X button next to their name.
+  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a model) pages:
+   * I can click an X button associated with my friend to permanently delete that friend.
+     * I will receive a confirmation modal asking if I am sure I want to delete my friend.
+       * So if my friend never paid me, I no longer have to talk to them.
