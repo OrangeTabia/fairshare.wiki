@@ -4,14 +4,14 @@
 
 ## `Users`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| email       | string    | not null, unique      |
-| password    | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                          |
+|-------------|-----------|----------------------------------|
+| id          | integer   | not null, primary key            |
+| name        | string    | string(100), not null            |
+| email       | string    | string(50), not null, unique     |
+| password    | string    | string(50), not null             |
+| created_at  | datetime  | not null                         |
+| updated_at  | datetime  | not null                         |
 
 
 ## `Friends`
@@ -33,11 +33,11 @@
 | id          | integer   | not null, primary key    |
 | payer_id    | integer   | not null, foreign key    |
 | receiver_id | integer   | not null, foreign key    |
-| description | string    | not null                 |
+| description | string    | string(1000), not null   |
 | amount      | integer   | not null                 |
 | expense_date| datetime  | not null                 |
 | settled     | boolean   | not null, default = False|
-| notes       | string    |                          |
+| notes       | string    | string(200)              |
 | created_at  | datetime  | not null                 |
 | updated_at  | datetime  | not null                 |
 
@@ -63,7 +63,7 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | expense_id  | integer   | not null, foreign key |
-| comment     | string    |                       |
+| comment     | string    | string(200)           |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -76,7 +76,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | creator_id  | integer   | not null, foreign key |
-| name        | string    | not null              |
+| name        | string    | string(100), not null |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -102,7 +102,7 @@
 | amount      | integer   | not null                  |
 | settled     | boolean   | not null, default = False |
 | expense_date| datetime  | not null                  |
-| notes       | string    |                           |
+| notes       | string    | string(200)               |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
