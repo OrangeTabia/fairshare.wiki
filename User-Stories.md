@@ -4,7 +4,7 @@
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+    * I would like to be able to enter my email, name, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -16,7 +16,7 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the login form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -33,30 +33,40 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
 
 
-## FauxTweets
+## Expenses
 
-### Create FauxTweets
+### Create Expense
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to create a new expense.
+  * When I'm on the `/:userId` page:
+    * I can add a new expense between a friend or a group.
+      * So that I can split expenses between my friend or group.
 
-### Viewing FauxTweets
+### Viewing Expenses
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in user, I want to be able to view all of my pending and settled expenses.
+  * When I'm on the `/:userId/all` page:
+    * I can view the ten most recently pending or settled expenses.
+      * So that I can view my current and past expense history.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to view all of my pending expenses.
+  * When I'm on the `/:userId/dashboard` page:
+    * I can view the ten most recent unsettled expenses whether I owe someone or they owe me.
+      * So that I can view all my current unsettled expenses.
+
+* As a logged in user, I want to be able to view a specific expense and its associated friends, group, comments, notes, and amounts due.
+  * When I'm on the `/:userId/all` page:
+    * I can view the details of the expense, as well as the associated friends, group, comments, notes, and amounts due.
+      * So that I can see what I owe, what is owed to me, and add comments to and edit the specified expenses (when expense is expanded).
+
+* As a logged in user, I want to be able to view a specific expense and its associated friends, group, comments, notes, and amounts due.
+  * When I'm on the `/:userId/dashboard` page:
+    * I can view the details of the expense, as well as the associated friends, group, comments, notes, and amounts due.
+      * So that I can see what I owe, what is owed to me, and have the ability to add comments to and edit the specified expenses (when expense is expanded).
 
 ### Updating FauxTweets
 
