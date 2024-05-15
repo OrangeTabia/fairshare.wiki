@@ -4,14 +4,15 @@
 
 ## `Users`
 
-| column name | data type | details                          |
-|-------------|-----------|----------------------------------|
-| id          | integer   | not null, primary key            |
-| name        | string    | string(100), not null            |
-| email       | string    | string(50), not null, unique     |
-| password    | string    | string(50), not null             |
-| created_at  | datetime  | not null                         |
-| updated_at  | datetime  | not null                         |
+| column name   | data type | details                          |
+|---------------|-----------|----------------------------------|
+| id            | integer   | not null, primary key            |
+| name          | string    | string(100), not null            |
+| email         | string    | string(50), not null, unique     |
+| password      | string    | string(50), not null             |
+| profile_image | string    | string(1000)                     |
+| created_at    | datetime  | not null                         |
+| updated_at    | datetime  | not null                         |
 
 
 ## `Friends`
