@@ -109,27 +109,27 @@
 
 
 ## `Group Expense Memberships`
-| column name | data type | details                 |
-|-------------|-----------|-------------------------|
-| id          | integer   | not null, primary key   |
-| user_id     | integer   | not null, foreign key   |
-| expense_id  | integer   | not null, foreign key   |
-| is_receiving| boolean   | not null, default = True|
-| amount      | integer   | not null                |
-| created_at  | datetime  | not null                |
-| updated_at  | datetime  | not null                |
+| column name      | data type | details                 |
+|------------------|-----------|-------------------------|
+| id               | integer   | not null, primary key   |
+| user_id          | integer   | not null, foreign key   |
+| group_expense_id | integer   | not null, foreign key   |
+| is_receiving     | boolean   | not null, default = True|
+| amount           | integer   | not null                |
+| created_at       | datetime  | not null                |
+| updated_at       | datetime  | not null                |
 
 
 ## `Group Expense Payments`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| expense_id  | integer   | not null, foreign key |
-| amount      | integer   | not null              |
-| payment_date| datetime  | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| user_id         | integer   | not null, foreign key |
+| group_expense_id| integer   | not null, foreign key |
+| amount          | integer   | not null              |
+| payment_date    | datetime  | not null              |
+| created_at      | datetime  | not null              |
+| updated_at      | datetime  | not null              |
 
 * separate from Expense Payments due to potentially conflicting expense_ids
