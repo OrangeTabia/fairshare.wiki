@@ -117,15 +117,15 @@
 
 * As a logged in user, I want to be able settle my expenses.
   * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
-    * I can add a new expense between a friend or a group.
-      * So that I can split expenses between my friend or group.
+    * I can settle expenses between a friend or a group now or set for a future date.
+      * So that I can pay off the friends I owe money to.
 
-### Viewing Expenses
+### Viewing Payments
 
-* As a logged in user, I want to be able to view all of my pending and settled expenses.
-  * When I'm on the `/:userId/all` page:
-    * I can view the ten most recently pending or settled expenses.
-      * So that I can view my current and past expense history.
+* As a logged in user, I want to be able to view all of my past payments.
+  * When I'm on the `/:userId/friends/:friendId` page:
+    * I can view the ten most recently settled payments.
+      * So that I can view all my past payments and payments sent to me.
 
 * As a logged in user, I want to be able to view all of my pending expenses.
   * When I'm on the `/:userId/dashboard` or `/:userId/friends/:friendId` page:
