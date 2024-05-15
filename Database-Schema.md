@@ -44,7 +44,7 @@
 
 * payer_id owes the money 
 
-## `Expense Payments`
+## `Friends Expense Payments`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
