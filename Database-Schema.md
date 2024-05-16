@@ -71,6 +71,9 @@
 
 ## BONUS
 
+![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/9eb8aded-b63c-4bd6-87a8-6dd8427687b1)
+
+
 ## `Groups`
 
 | column name | data type | details               |
