@@ -125,6 +125,8 @@
 | updated_at       | datetime  | not null                |
 
 
+
+* can omit from schema 
 ## `Group Expense Payments`
 
 | column name     | data type | details               |
