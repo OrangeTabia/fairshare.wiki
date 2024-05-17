@@ -9,7 +9,7 @@
 | id            | integer   | not null, primary key            |
 | name          | string    | string(100), not null            |
 | email         | string    | string(50), not null, unique     |
-| password      | string    | string(50), not null             |
+| password      | string    | string(255), not null             |
 | profile_image | string    | string(1000), not null           |
 | created_at    | datetime  | not null                         |
 | updated_at    | datetime  | not null                         |
@@ -36,7 +36,7 @@
 | receiver_id | integer   | not null, foreign key    |
 | description | string    | string(1000), not null   |
 | amount      | integer   | not null                 |
-| expense_date| datetime  | not null                 |
+| expense_date| date      | not null                 |
 | settled     | boolean   | not null, default = False|
 | notes       | string    | string(200)              |
 | created_at  | datetime  | not null                 |
@@ -52,7 +52,7 @@
 | user_id     | integer   | not null, foreign key |
 | expense_id  | integer   | not null, foreign key |
 | amount      | integer   | not null              |
-| payment_date| datetime  | not null              |
+| payment_date| date      | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -105,7 +105,7 @@
 | description | string    | string(200), not null     |
 | amount      | integer   | not null                  |
 | settled     | boolean   | not null, default = False |
-| expense_date| datetime  | not null                  |
+| expense_date| date      | not null                  |
 | notes       | string    | string(200)               |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
@@ -131,7 +131,7 @@
 | user_id         | integer   | not null, foreign key |
 | group_expense_id| integer   | not null, foreign key |
 | amount          | integer   | not null              |
-| payment_date    | datetime  | not null              |
+| payment_date    | date      | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
