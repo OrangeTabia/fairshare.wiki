@@ -2,6 +2,8 @@
 
 ## Pages:
 
-[[https://github.com/OrangeTabia/Python-Project/wiki/Features|Feature List]]
-[[https://github.com/OrangeTabia/Python-Project/wiki/User-Stories|User Stories]]
-[[https://github.com/OrangeTabia/Python-Project/wiki/Database-Schema|Database Schema]]
+> [[Feature List|https://github.com/OrangeTabia/Python-Project/wiki/Features]]
+
+> [[User Stories|https://github.com/OrangeTabia/Python-Project/wiki/User-Stories]]
+
+> [[Database Schema|https://github.com/OrangeTabia/Python-Project/wiki/Database-Schema]]
