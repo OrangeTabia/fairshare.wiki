@@ -50,8 +50,8 @@
 |-------------------|-----------|-----------------------|
 | id                | integer   | not null, primary key |
 | user_id           | integer   | not null, foreign key |
-| friends_expense_id| integer   | not null, foreign key |
-| group_expense_id  | integer   | not null, foreign key |
+| friends_expense_id| integer   | foreign key           |
+| group_expense_id  | integer   | foreign key           |
 | amount            | integer   | not null              |
 | payment_date      | date      | not null              |
 | created_at        | datetime  | not null              |
