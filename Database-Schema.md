@@ -44,17 +44,18 @@
 
 * payer_id owes the money 
 
-## `Friends Expense Payments`
+## `Expense Payments`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| expense_id  | integer   | not null, foreign key |
-| amount      | integer   | not null              |
-| payment_date| date      | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| id                | integer   | not null, primary key |
+| user_id           | integer   | not null, foreign key |
+| friends_expense_id| integer   | not null, foreign key |
+| group_expense_id  | integer   | not null, foreign key |
+| amount            | integer   | not null              |
+| payment_date      | date      | not null              |
+| created_at        | datetime  | not null              |
+| updated_at        | datetime  | not null              |
 
 
 ## `Comments`
