@@ -1,4 +1,4 @@
-# Welcome to the fairshare Python project wiki!
+# Welcome to the `fairshare` Python Project wiki!
 
 ## Pages:
 
