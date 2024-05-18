@@ -141,19 +141,19 @@
 ### View Friends
 
 * As a logged in user, I want to be able to view all of my friends names in a list.
-  * When I'm on the `users/:userId/all`, `users/:userId/dashboard`, or `users/:userId/friends/:friendId` page:
+  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
     * I can view all my friends names with a scroll bar.
       * So that I can see a list of all my friends.
 
 * As a logged in user, I want to be able to view the details of expenses between each of my friends individually.
-  * When I'm on the `users/:userId/friends/:friendId` page:
+  * When I'm on the `/:userId/friends/:friendId` page:
     * I can view all expenses between me and my selected friend.
       * So I can see if either of us owe each other any money.
 
 ### Delete Friends
 
 * As a logged in user, I want to be able to delete any any friend by clicking a X button next to their name.
-  * When I'm on the `users/:userId/all`, `users/:userId/dashboard`, or `users/:userId/friends/:friendId` (opens a model) pages:
+  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a model) pages:
    * I can click an X button associated with my friend to permanently delete that friend.
      * I will receive a confirmation modal asking if I am sure I want to delete my friend.
        * So if my friend never paid me, I no longer have to talk to them.
