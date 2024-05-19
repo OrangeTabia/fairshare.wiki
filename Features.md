@@ -13,7 +13,8 @@ FauxSplitwise, a Splitwise clone, is a website for users to split shared expense
 ## 2. Expenses
 
 * Logged in users can post expenses.
-* Logged in users can edit and delete their own expenses.
+* Logged in users can edit their own expenses.
+* Logged in users can delete their own expenses.
 * All users can view a sampling of their own most recent activities.
 
 ## 3. Comments 
