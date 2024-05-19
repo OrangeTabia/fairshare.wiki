@@ -133,7 +133,7 @@
 ### Add a Friend
 
 * As a logged in user, I want to be able to add friends to my account.
-  * When I'm on the `users/:userId/all`, `users/:userId/dashboard`, or `users/:userId/friends/:friendId` (opens a modal) page:
+  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
     * I can click the Invite Friends button, or add button on the Friends headliner.
       * I can add a friend to my friends list by entering their email.
        * So that All my friends and I can split expenses fairly.
