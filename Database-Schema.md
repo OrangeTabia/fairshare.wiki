@@ -9,7 +9,7 @@
 | id            | integer   | not null, primary key            |
 | name          | string    | string(100), not null            |
 | email         | string    | string(50), not null, unique     |
-| password      | string    | string(255), not null             |
+| password      | string    | string(255), not null            |
 | profile_image | string    | string(1000), not null           |
 | created_at    | datetime  | not null                         |
 | updated_at    | datetime  | not null                         |
